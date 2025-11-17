@@ -1,0 +1,24 @@
+{
+  "name": "pe-video-analysis-app",
+  "version": "1.0.0",
+  "description": "Physical Education Video Analysis Application with Interactive Video Replay",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "build": "npm run build:backend && npm run build:frontend"
+  },
+  "keywords": [
+    "physical-education",
+    "video-analysis",
+    "ai",
+    "gemini",
+    "sports",
+    "coaching"
+  ],
+  "author": "",
+  "license": "MIT"
+}
